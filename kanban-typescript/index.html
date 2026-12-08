@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanban board</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: #f8fafc; }
+    #board { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; margin-top: 1rem; }
+    section { background: #e2e8f0; border-radius: 10px; padding: .75rem; min-height: 12rem; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; gap: .5rem; align-items: center; background: #fff; padding: .6rem; border-radius: 8px; margin-bottom: .5rem; cursor: grab; }
+    li span { flex: 1; overflow-wrap: anywhere; }
+    input, button, select { font: inherit; padding: .35rem .6rem; }
+  </style>
+</head>
+<body>
+  <h1>Kanban board</h1>
+  <form id="new-card">
+    <input id="title" placeholder="New card" maxlength="120" required>
+    <button>Add</button>
+  </form>
+  <div id="board"></div>
+  <script src="dist/app.js"></script>
+</body>
+</html>
